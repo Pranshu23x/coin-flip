@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FlipMaster - Ultimate Coin Flip</title>
+    <title>CoinFlip.io - Ultimate Coin Flip</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -59,7 +59,7 @@
         <header class="flex justify-between items-center mb-12">
             <div class="flex items-center">
                 <i class="fas fa-coins text-3xl text-yellow-400 mr-3"></i>
-                <h1 class="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-yellow-400 to-yellow-200">FlipMaster</h1>
+                <h1 class="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-yellow-400 to-yellow-200">CoinFlip.io</h1>
             </div>
             <div class="flex space-x-4 items-center">
                 <a href="https://www.instagram.com/pranshu23x/" target="_blank" class="flex items-center bg-gradient-to-r from-pink-500 to-purple-600 px-4 py-2 rounded-full hover:opacity-90 transition">
@@ -92,18 +92,10 @@
             </div>
 
             <!-- Controls -->
-            <div class="flex flex-col md:flex-row gap-4 mb-8 w-full max-w-md">
-                <button id="flipBtn" class="flex-1 bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 text-white font-bold py-4 px-6 rounded-full shadow-lg transition-all transform hover:scale-105 active:scale-95">
-                    <i class="fas fa-random mr-2"></i> Random Flip
+            <div class="mb-8 w-full max-w-md">
+                <button id="flipBtn" class="w-full bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 text-white font-bold py-4 px-6 rounded-full shadow-lg transition-all transform hover:scale-105 active:scale-95">
+                    <i class="fas fa-random mr-2"></i> Flip Coin
                 </button>
-                <div class="flex gap-2">
-                    <button id="headsBtn" class="flex-1 bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white font-bold py-4 px-6 rounded-full shadow-lg transition-all transform hover:scale-105 active:scale-95">
-                        <i class="fas fa-head-side-virus mr-2"></i> Heads
-                    </button>
-                    <button id="tailsBtn" class="flex-1 bg-gradient-to-r from-red-500 to-pink-600 hover:from-red-600 hover:to-pink-700 text-white font-bold py-4 px-6 rounded-full shadow-lg transition-all transform hover:scale-105 active:scale-95">
-                        <i class="fas fa-paw mr-2"></i> Tails
-                    </button>
-                </div>
             </div>
 
             <!-- Stats -->
@@ -164,8 +156,6 @@
         // DOM Elements
         const coin = document.getElementById('coin');
         const flipBtn = document.getElementById('flipBtn');
-        const headsBtn = document.getElementById('headsBtn');
-        const tailsBtn = document.getElementById('tailsBtn');
         const resultPopup = document.getElementById('resultPopup');
         const resultText = document.getElementById('resultText');
         const resultSubtext = document.getElementById('resultSubtext');
@@ -212,14 +202,6 @@
             
             flipBtn.addEventListener('click', () => {
                 userChoice = null;
-                flipCoin();
-            });
-            headsBtn.addEventListener('click', () => {
-                userChoice = 'heads';
-                flipCoin();
-            });
-            tailsBtn.addEventListener('click', () => {
-                userChoice = 'tails';
                 flipCoin();
             });
             closeResult.addEventListener('click', () => {
